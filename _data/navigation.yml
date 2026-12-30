@@ -8,8 +8,8 @@ main:
     url: /#experience
   - title: "Education"
     url: /#education
+  - title: "Scholar"
+    url: https://scholar.google.com/citations?user=arzvOlgAAAAJ&hl=en
   - title: "WAVE Lab"
     url: https://zhlwavelab.com/
     icon: wave.svg
-  - title: "Scholar"
-    url: https://scholar.google.com/citations?user=arzvOlgAAAAJ&hl=en
